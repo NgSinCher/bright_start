@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804995687185",
+    "project_id": "project2033-bright-start",
+    "storage_bucket": "project2033-bright-start.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804995687185:android:ce3426deadd5543162e2b0",
+        "android_client_info": {
+          "package_name": "com.example.bright_start"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD93ip_zMQDuOSag-M_hFOKKiQRveL1SME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
